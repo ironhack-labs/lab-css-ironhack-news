@@ -194,7 +194,7 @@ header {
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid #ffffff;
+  border: 2px solid #ffffff;
 }
 
   .articles-container {
@@ -203,12 +203,42 @@ header {
   justify-content: space-between;
   flex-direction: column;
   align-items: center;
+  gap: 20px;
   padding: 20px;
 }
-  .article {
+.article {
+
   width: 100%;
   padding: 20px;
   border: 1px solid #ccc;
+  
+}
+
+.main-article h2 {
+  
+  margin-top: 20px;
+}
+
+.main-article {
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.main-article .image {
+  width: 100%;
+  padding: 0 20px;
+  height: auto;
+
+}
+
+.main-article .content {
+  width: 100%;
+  padding: 0 20px;
+  height: auto;
 }
 
 }
