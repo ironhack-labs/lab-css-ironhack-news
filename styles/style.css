@@ -16,6 +16,7 @@ body, h1, h2, h3, h4, h5, h6, p, ol, ul {
 }
 
 
+
 /*  DO NOT REMOVE - Styling for the label showing the viewport width */
 .viewport-dimensions {
   position: fixed;
@@ -80,7 +81,8 @@ header {
   list-style-type: none;
   width: 100%;
   display: flex;
-  justify-content: flex-start;
+  justify-content: center;
+  align-items: center;
 }
 
 .navbar li {
@@ -177,3 +179,72 @@ header {
 }
   
 /* Write your CSS below */
+
+
+/*iteration 3: Mobile Style*/ 
+
+@media (max-width: 480px) {
+  .navbar
+    {
+      display: none;
+    }
+
+    .menu-icon 
+    {
+      display: block;
+      margin: 0 auto;
+    }
+  }
+
+  @media (min-width: 480px) {
+    .menu-icon 
+    {
+      display: none;
+    }
+  }
+
+
+/*iteration 2: Tablet styles*/ 
+
+@media (min-width: 760px) and (max-width: 1024px) {
+  .articles-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: space-between;
+    gap: 20px; 
+  }
+
+  .article {
+    width: 48%;
+  }
+}
+
+/*iteration 1: Responsivitiy*/ 
+
+@media (max-width: 760px) {
+  .navbar, .main-article, .articles-container {
+    flex-direction: column;
+  }
+
+  .navbar li {
+    width: 100%;
+    border: 1px solid #ffffff;
+  }
+
+.main-article .image, .main-article .content  {
+  width: 100%;
+  padding: 20px;
+  height: auto;
+}
+
+.articles-container {
+  width: 100%; 
+  gap: 20px;
+}
+
+.article {
+  width: 100%;
+}
+}
