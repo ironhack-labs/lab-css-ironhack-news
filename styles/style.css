@@ -222,8 +222,9 @@ padding: 0;}
   width: 100%;
   margin-bottom: 20px;
 }
+}
 
-@media (max-width: 760px, max-height: 1024px) {
+@media (max-width: 760px) and (max-height: 1024px) {
     .navbar {
   display: flex;
   flex-direction: column; 
